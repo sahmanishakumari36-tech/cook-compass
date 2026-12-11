@@ -16,8 +16,8 @@ Final project for Mobile App Design (Flutter), semester 2026-2.
 1. Install the Flutter SDK and start an Android or iOS emulator. The emulator needs internet access.
 2. Clone the repository:
    ```
-   git clone https://github.com/<username>/mobile-app-final-<student ID>.git
-   cd mobile-app-final-<student ID>
+   git clone https://github.com/sahmanishakumari36-tech/cook-compass.git
+   cd cook-compass
    ```
 3. Get the packages and run:
    ```
