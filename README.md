@@ -44,11 +44,19 @@ Final project for Mobile App Design (Flutter), semester 2026-2.
 - [x] Open the recipe video on YouTube (`url_launcher`)
 - [x] Pull-to-refresh on the categories, meal list and favorites screens
 
-## Screenshots
+## App Screenshots
 
-| Home | Meal detail | Search | Favorites |
-|---|---|---|---|
-| ![Home](screenshots/home.png) | ![Detail](screenshots/detail.png) | ![Search](screenshots/search.png) | ![Favorites](screenshots/favorites.png) |
+### 1. Home Screen
+![Home](assets/screenshots/home.png)
+
+### 2. Search Screen
+![Search](assets/screenshots/search.png)
+
+### 3. Recipe Detail Screen
+![Recipe Detail](assets/screenshots/recipe_detail.png)
+
+### 4. Favorites Screen
+![Favorites](assets/screenshots/favorites.png)
 
 ## Project structure
 
